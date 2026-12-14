@@ -45,12 +45,9 @@ public class CheckoutServiceTests
         var discountMock = new Mock<IDiscountService>();
         var checkout = new CheckoutService(discountMock.Object);
 
-        // Act
-        bool actual = checkout.IsFreeDelivery(-1m);
-
-        // Assert
         Assert.Throws<ArgumentOutOfRangeException>(() => checkout.IsFreeDelivery(-1m));
     }
+
 
     [Test]
     public void Does_SAVE10_ReturnsTheNewPrice()
