@@ -22,6 +22,39 @@ public class CheckoutServiceTests
         Assert.That(actual, Is.True);
     }
 
+    [TestCase(99,false)]
+    [TestCase(100,true)]
+    [TestCase(101,true)]
+    public void TestCaseIsFreeDelivery(decimal amount ,bool result)
+    {
+        // Arrange
+        var discountMock = new Mock<IDiscountService>();
+        var checkout = new CheckoutService(discountMock.Object);
+
+        // Act
+        bool actual = checkout.IsFreeDelivery(amount);
+
+        // Assert
+        Assert.That(actual, Is.EqualTo(result));
+    }
+
+    [Test]
+    public void IsFreeDelivery_ThrowsEx()
+    {
+        // Arrange
+        var discountMock = new Mock<IDiscountService>();
+        var checkout = new CheckoutService(discountMock.Object);
+
+        // Act
+        bool actual = checkout.IsFreeDelivery(-1m);
+
+        // Assert
+        Assert.Throws<ArgumentOutOfRangeException>(() => checkout.IsFreeDelivery(-1m));
+    }
+
+    
+
+
     // ТУК ДОБАВЕТЕ СВОИТЕ ТЕСТОВЕ.
     // 1) [TestCase] за 99, 100 и 101
     // 2) Assert.Throws при отрицателна сума
