@@ -1,5 +1,5 @@
 Имена и клас: Svetoslav 12g
-GitHub хранилище (URL):
+GitHub хранилище (URL): https://github.com/Sverlio/CheckoutControl
 Pull Request (URL):
 Име на branch:
 Брой успешни тестови случая:
