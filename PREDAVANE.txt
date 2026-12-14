@@ -1,7 +1,7 @@
 Имена и клас: Svetoslav 12g
 GitHub хранилище (URL): https://github.com/Sverlio/CheckoutControl
-Pull Request (URL):
-Име на branch:
-Брой успешни тестови случая:
-Брой неуспешни тестови случая:
-Кратко описание на поправената грешка:
+Pull Request (URL): https://github.com/Sverlio/CheckoutControl/pull/1
+Име на branch: feature/checkput-tests
+Брой успешни тестови случая: 8
+Брой неуспешни тестови случая: 0
+Кратко описание на поправената грешка:  return amount > 100m; dobavih = za da broi i 100m
